@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mahesh Nakkalapally — Designer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=Roboto:wght@100;300;400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- LOADER -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <div class="loader-line"></div>
+      <div class="loader-text">MN</div>
+    </div>
+  </div>
+
+  <!-- CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- NAV -->
+  <nav id="nav">
+    <div class="nav-logo">
+      <span class="logo-m">M</span><span class="logo-dot">·</span><span class="logo-n">N</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#about" data-text="About">About</a></li>
+      <li><a href="#skills" data-text="Skills">Skills</a></li>
+      <li><a href="#experience" data-text="Experience">Experience</a></li>
+      <li><a href="#industries" data-text="Industries">Industries</a></li>
+      <li><a href="#education" data-text="Education">Education</a></li>
+    </ul>
+    <a href="https://www.behance.net/mcreative2" target="_blank" class="nav-cta">View Work ↗</a>
+    <button class="nav-burger" id="navBurger" aria-label="Menu">
+      <span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#about" class="mobile-link">About</a></li>
+      <li><a href="#skills" class="mobile-link">Skills</a></li>
+      <li><a href="#experience" class="mobile-link">Experience</a></li>
+      <li><a href="#industries" class="mobile-link">Industries</a></li>
+      <li><a href="#education" class="mobile-link">Education</a></li>
+      <li><a href="https://www.behance.net/mcreative2" target="_blank" class="mobile-link">Behance ↗</a></li>
+    </ul>
+  </div>
+
+  <!-- ═══════════════════════════════ HERO ═══════════════════════════════ -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-text" aria-hidden="true">DESIGN</div>
+    <div class="hero-content">
+      <div class="hero-tag reveal-up">
+        <span class="tag-line"></span>
+        <span>UI/UX · Graphic Design · Brand Identity</span>
+      </div>
+      <h1 class="hero-name reveal-up">
+        <span class="name-first">Mahesh</span>
+        <span class="name-last">Nakkalapally</span>
+      </h1>
+      <p class="hero-desc reveal-up">
+        Senior Designer crafting premium visual experiences for FMCG, Pharma, Cosmetics &amp; E-commerce since 2013.
+      </p>
+      <div class="hero-actions reveal-up">
+        <a href="mailto:creativem1989@gmail.com" class="btn-gold">Get In Touch</a>
+        <a href="https://www.behance.net/mcreative2" target="_blank" class="btn-ghost">Behance ↗</a>
+        <a href="https://www.linkedin.com/in/maheshnakkalapally-2428422bb" target="_blank" class="btn-ghost">LinkedIn ↗</a>
+      </div>
+    </div>
+
+    <div class="hero-side">
+      <div class="stat-card reveal-right" style="--d:0.5s">
+        <div class="stat-num" data-count="12">0</div>
+        <div class="stat-plus">+</div>
+        <div class="stat-label">Years<br>Experience</div>
+      </div>
+      <div class="stat-card reveal-right" style="--d:0.65s">
+        <div class="stat-num" data-count="4">0</div>
+        <div class="stat-plus"></div>
+        <div class="stat-label">Core<br>Industries</div>
+      </div>
+      <div class="stat-card reveal-right" style="--d:0.8s">
+        <div class="stat-num" data-count="8">0</div>
+        <div class="stat-plus">+</div>
+        <div class="stat-label">Design<br>Tools</div>
+      </div>
+
+      <div class="hero-contact reveal-right" style="--d:0.95s">
+        <a href="mailto:creativem1989@gmail.com" class="hc-row">
+          <span class="hc-icon">@</span>
+          <span>creativem1989@gmail.com</span>
+        </a>
+        <a href="https://www.behance.net/mcreative2" target="_blank" class="hc-row">
+          <span class="hc-icon">Bē</span>
+          <span>behance.net/mcreative2</span>
+        </a>
+        <a href="https://www.linkedin.com/in/maheshnakkalapally-2428422bb" target="_blank" class="hc-row">
+          <span class="hc-icon">in</span>
+          <span>linkedin.com/in/maheshnakkalapally</span>
+        </a>
+        <div class="hc-row">
+          <span class="hc-icon">◎</span>
+          <span>Hyderabad, Telangana, India</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ ABOUT ══════════════════════════════ -->
+  <section id="about" class="section about-section">
+    <div class="section-header reveal-up">
+      <span class="sec-num">01</span>
+      <span class="sec-rule"></span>
+      <h2 class="sec-title">About</h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-text reveal-up">
+        <p>Senior Graphic Designer with <strong>10+ years</strong> of experience delivering impactful visual solutions across FMCG, pharma, cosmetics, and e-commerce industries.</p>
+        <p>Specialized in creating <strong>high-converting Amazon A+ Content</strong>, product infographics, comparison charts, and enhanced brand visuals that drive engagement and sales.</p>
+        <p>Strong expertise in <strong>packaging design, branding, and digital creatives</strong> that build consistent and powerful brand identities — with a proven ability to lead design projects and implement structured design systems.</p>
+        <ul class="expertise-list">
+          <li>Amazon A+ Content &amp; Product Infographics</li>
+          <li>Packaging Design &amp; Brand Identity</li>
+          <li>UI/UX Design &amp; UX Research</li>
+          <li>Digital Creatives &amp; Social Media</li>
+          <li>Design Systems &amp; Project Leadership</li>
+        </ul>
+      </div>
+      <div class="about-cards reveal-up">
+        <div class="info-card">
+          <span class="card-label">Current Role</span>
+          <span class="card-value">Sr. Graphic Designer · Venki Creations</span>
+        </div>
+        <div class="info-card">
+          <span class="card-label">Location</span>
+          <span class="card-value">Begumpet, Hyderabad — Telangana, India</span>
+        </div>
+        <div class="info-card">
+          <span class="card-label">Focus</span>
+          <span class="card-value">Fast, strategic &amp; result-oriented creative solutions aligned with business goals</span>
+        </div>
+        <div class="info-card highlight-card">
+          <span class="card-label">Contact</span>
+          <span class="card-value">creativem1989@gmail.com</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ SKILLS ═════════════════════════════ -->
+  <section id="skills" class="section skills-section">
+    <div class="section-header reveal-up">
+      <span class="sec-num">02</span>
+      <span class="sec-rule"></span>
+      <h2 class="sec-title">Tools &amp; Skills</h2>
+    </div>
+
+    <div class="tools-grid reveal-up">
+      <div class="tool-card" data-tool="Ai">
+        <div class="tool-abbr">Ai</div>
+        <div class="tool-name">Illustrator</div>
+        <div class="tool-sub">Adobe CC</div>
+        <div class="tool-bar"><div class="tool-fill" style="--w:95%"></div></div>
+      </div>
+      <div class="tool-card" data-tool="Ps">
+        <div class="tool-abbr">Ps</div>
+        <div class="tool-name">Photoshop</div>
+        <div class="tool-sub">Adobe CC</div>
+        <div class="tool-bar"><div class="tool-fill" style="--w:95%"></div></div>
+      </div>
+      <div class="tool-card" data-tool="Id">
+        <div class="tool-abbr">Id</div>
+        <div class="tool-name">InDesign</div>
+        <div class="tool-sub">Adobe CC</div>
+        <div class="tool-bar"><div class="tool-fill" style="--w:88%"></div></div>
+      </div>
+      <div class="tool-card" data-tool="Cd">
+        <div class="tool-abbr">Cd</div>
+        <div class="tool-name">CorelDRAW</div>
+        <div class="tool-sub">Vector Suite</div>
+        <div class="tool-bar"><div class="tool-fill" style="--w:97%"></div></div>
+      </div>
+      <div class="tool-card" data-tool="Fg">
+        <div class="tool-abbr">Fg</div>
+        <div class="tool-name">Figma</div>
+        <div class="tool-sub">UI/UX Design</div>
+        <div class="tool-bar"><div class="tool-fill" style="--w:85%"></div></div>
+      </div>
+      <div class="tool-card" data-tool="Cv">
+        <div class="tool-abbr">Cv</div>
+        <div class="tool-name">Canva</div>
+        <div class="tool-sub">Social &amp; Digital</div>
+        <div class="tool-bar"><div class="tool-fill" style="--w:90%"></div></div>
+      </div>
+      <div class="tool-card" data-tool="WP">
+        <div class="tool-abbr">WP</div>
+        <div class="tool-name">WordPress</div>
+        <div class="tool-sub">Web Design</div>
+        <div class="tool-bar"><div class="tool-fill" style="--w:80%"></div></div>
+      </div>
+      <div class="tool-card" data-tool="AI">
+        <div class="tool-abbr">AI</div>
+        <div class="tool-name">MS Copilot</div>
+        <div class="tool-sub">AI-Assisted</div>
+        <div class="tool-bar"><div class="tool-fill" style="--w:82%"></div></div>
+      </div>
+    </div>
+
+    <div class="specialty-wrap reveal-up">
+      <div class="specialty-label">Specialisations</div>
+      <div class="specialty-grid">
+        <div class="spec-tag">Amazon A+ Content</div>
+        <div class="spec-tag">Product Infographics</div>
+        <div class="spec-tag">Comparison Charts</div>
+        <div class="spec-tag">Brand Identity</div>
+        <div class="spec-tag">Packaging Design</div>
+        <div class="spec-tag">UX Research</div>
+        <div class="spec-tag">Design Systems</div>
+        <div class="spec-tag">Social Media Creatives</div>
+        <div class="spec-tag">E-commerce Visuals</div>
+        <div class="spec-tag">Digital Marketing</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ EXPERIENCE ════════════════════════════ -->
+  <section id="experience" class="section exp-section">
+    <div class="section-header reveal-up">
+      <span class="sec-num">03</span>
+      <span class="sec-rule"></span>
+      <h2 class="sec-title">Experience</h2>
+    </div>
+    <div class="timeline">
+      <div class="tl-item reveal-up">
+        <div class="tl-dot active"></div>
+        <div class="tl-content">
+          <div class="tl-period">July 2019 — Present &nbsp;·&nbsp; 6+ Years</div>
+          <h3 class="tl-role">Sr. Graphic Designer</h3>
+          <div class="tl-company">Venki Creations — Begumpet, Hyderabad</div>
+          <p class="tl-desc">Leading end-to-end design projects across brand identity, packaging, and e-commerce. Creating high-converting Amazon A+ Content, product infographics, and enhanced brand visuals. Implementing structured design systems and ensuring client satisfaction with fast, strategic, and result-oriented creative solutions aligned with business goals.</p>
+          <div class="tl-tags">
+            <span>Brand Identity</span>
+            <span>Packaging</span>
+            <span>Amazon A+</span>
+            <span>E-commerce</span>
+          </div>
+        </div>
+      </div>
+      <div class="tl-item reveal-up">
+        <div class="tl-dot"></div>
+        <div class="tl-content">
+          <div class="tl-period">2013 — 2019 &nbsp;·&nbsp; Prior Experience</div>
+          <h3 class="tl-role">Graphic Designer</h3>
+          <div class="tl-company">Multiple Studios &amp; Agencies</div>
+          <p class="tl-desc">Over 6 years of foundational design experience in branding, print media, and packaging across FMCG, cosmetics, and retail clients. Built deep mastery of CorelDRAW, Adobe Photoshop, and Illustrator.</p>
+          <div class="tl-tags">
+            <span>Print Design</span>
+            <span>Branding</span>
+            <span>CorelDRAW</span>
+            <span>Adobe Suite</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════ INDUSTRIES ═══════════════════════════ -->
+  <section id="industries" class="section ind-section">
+    <div class="section-header reveal-up">
+      <span class="sec-num">04</span>
+      <span class="sec-rule"></span>
+      <h2 class="sec-title">Industries</h2>
+    </div>
+    <div class="ind-grid reveal-up">
+      <div class="ind-card">
+        <div class="ind-num">01</div>
+        <h4 class="ind-name">FMCG</h4>
+        <p class="ind-desc">Fast-moving consumer goods packaging, POS materials, and retail display creatives.</p>
+      </div>
+      <div class="ind-card">
+        <div class="ind-num">02</div>
+        <h4 class="ind-name">Pharma</h4>
+        <p class="ind-desc">Pharmaceutical packaging, regulatory-compliant label design, and medical brand identity.</p>
+      </div>
+      <div class="ind-card">
+        <div class="ind-num">03</div>
+        <h4 class="ind-name">Cosmetics</h4>
+        <p class="ind-desc">Premium beauty packaging, brand storytelling visuals, and cosmetic product infographics.</p>
+      </div>
+      <div class="ind-card">
+        <div class="ind-num">04</div>
+        <h4 class="ind-name">E-commerce</h4>
+        <p class="ind-desc">Amazon A+ Content, comparison charts, product listings, and conversion-focused visuals.</p>
+      </div>
+      <div class="ind-card">
+        <div class="ind-num">05</div>
+        <h4 class="ind-name">Branding</h4>
+        <p class="ind-desc">End-to-end brand identity systems, logo design, style guides, and visual language.</p>
+      </div>
+      <div class="ind-card">
+        <div class="ind-num">06</div>
+        <h4 class="ind-name">Digital</h4>
+        <p class="ind-desc">Social media creatives, UI/UX design, digital marketing assets, and web design.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════ EDUCATION ════════════════════════════ -->
+  <section id="education" class="section edu-section">
+    <div class="section-header reveal-up">
+      <span class="sec-num">05</span>
+      <span class="sec-rule"></span>
+      <h2 class="sec-title">Education</h2>
+    </div>
+    <div class="edu-card reveal-up">
+      <div class="edu-left">
+        <div class="edu-label">Academic Background</div>
+        <h3 class="edu-degree">Bachelor of Commerce<br>Business &amp; Commerce</h3>
+        <p class="edu-inst">New Govt. Degree College, Khairtabad<br>Osmania University — Hyderabad</p>
+      </div>
+      <div class="edu-right">
+        <div class="edu-year">2013</div>
+        <div class="edu-period">June 2009 — July 2013</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ FOOTER ════════════════════════════ -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-name">Mahesh Nakkalapally</div>
+        <div class="footer-tagline">"Strategic, result-oriented creative solutions — built for business impact."</div>
+      </div>
+      <div class="footer-links-col">
+        <div class="footer-col-label">Navigate</div>
+        <ul class="footer-nav">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#industries">Industries</a></li>
+          <li><a href="#education">Education</a></li>
+        </ul>
+      </div>
+      <div class="footer-links-col">
+        <div class="footer-col-label">Connect</div>
+        <ul class="footer-nav">
+          <li><a href="mailto:creativem1989@gmail.com">Email</a></li>
+          <li><a href="https://www.behance.net/mcreative2" target="_blank">Behance ↗</a></li>
+          <li><a href="https://www.linkedin.com/in/maheshnakkalapally-2428422bb" target="_blank">LinkedIn ↗</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 Mahesh Nakkalapally. All rights reserved.</span>
+      <span>Hyderabad, Telangana, India</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
